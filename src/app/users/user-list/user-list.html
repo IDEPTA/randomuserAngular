@@ -1,0 +1,10 @@
+<div class="list">
+  @for (user of users(); track user) {
+    <app-user-card [user]="user" />
+  } @empty {
+    <div class="empty">
+      <h2>Пока никого нет</h2>
+      <p>Нажми «Загрузить пользователей», чтобы увидеть карточки.</p>
+    </div>
+  }
+</div>

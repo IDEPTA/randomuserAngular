@@ -1,0 +1,21 @@
+<article class="user-card">
+  <header class="profile">
+    <img [src]="user().picture.large" [alt]="user().name.first + ' ' + user().name.last" width="64" height="64" loading="lazy" />
+    <div class="identity">
+      <p class="username">&#64;{{ user().login.username }}</p>
+      <h2>{{ user().name.first }} {{ user().name.last }}</h2>
+      <p class="summary">{{ user().dob.age }} лет · {{ user().location.country }} · {{ user().nat }}</p>
+    </div>
+  </header>
+
+  <dl>
+    <div><dt>Email</dt><dd><a [href]="'mailto:' + user().email">{{ user().email }}</a></dd></div>
+    <div><dt>Телефон</dt><dd>{{ user().phone }}</dd></div>
+    <div><dt>Мобильный</dt><dd>{{ user().cell }}</dd></div>
+    <div><dt>Дата рождения</dt><dd>{{ user().dob.date | date:'dd.MM.yyyy' }}</dd></div>
+    <div><dt>Пол</dt><dd>{{ user().gender === 'male' ? 'Мужской' : 'Женский' }}</dd></div>
+    <div><dt>Адрес</dt><dd>{{ user().location.street.name }}, {{ user().location.street.number }}<br />{{ user().location.city }}, {{ user().location.state }}<br />{{ user().location.country }}, {{ user().location.postcode }}</dd></div>
+    <div><dt>Часовой пояс</dt><dd>UTC {{ user().location.timezone.offset }}</dd></div>
+    <div><dt>Регистрация</dt><dd>{{ user().registered.date | date:'dd.MM.yyyy' }}</dd></div>
+  </dl>
+</article>
