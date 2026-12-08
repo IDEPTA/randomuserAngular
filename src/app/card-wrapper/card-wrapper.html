@@ -1,0 +1,14 @@
+<div class="card-wrap">
+  <header class="panel-header">
+    <div>
+      <p class="eyebrow">RANDOM USER</p>
+      <h1>Пользователи</h1>
+    </div>
+    <span class="count">{{ users().length }}</span>
+  </header>
+  <app-user-list></app-user-list>
+  <footer class="panel-footer">
+    <button type="button" (click)="getUser()">Загрузить пользователей</button>
+    <p>Новая подборка из 10 человек</p>
+  </footer>
+</div>

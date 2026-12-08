@@ -1,0 +1,26 @@
+:host { display: block; min-width: 0; }
+
+.user-card {
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e1e9e6;
+  border-radius: 16px;
+}
+
+.profile { display: flex; align-items: center; gap: 14px; }
+.profile img { flex-shrink: 0; border-radius: 18px; object-fit: cover; background: #e0ece9; }
+.identity { min-width: 0; }
+h2 { margin: 4px 0 6px; font-size: 20px; overflow-wrap: anywhere; }
+.username { margin: 0; color: #a44016; font-size: 12px; overflow-wrap: anywhere; }
+.summary { margin: 0; color: #617575; font-size: 12px; line-height: 1.5; }
+dl { margin: 20px 0 0; }
+dl > div { display: grid; grid-template-columns: 115px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-top: 1px solid #edf1ef; }
+dt { color: #617575; font-size: 12px; }
+dd { margin: 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+a { color: #285f63; text-underline-offset: 3px; }
+
+@media (max-width: 420px) {
+  .user-card { padding: 16px; }
+  dl > div { grid-template-columns: 1fr; gap: 4px; }
+  h2 { font-size: 18px; }
+}
